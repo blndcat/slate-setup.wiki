@@ -32,12 +32,11 @@ https://pqrs.org/osx/karabiner/
 
 From http://brettterpstra.com/2012/12/08/a-useful-caps-lock-key/ 
 
-Launch Karabiner, select Misc & Uninstall tab and Click Open Private xml (private.xml file in repository)
+1. Launch Karabiner, select Misc & Uninstall tab and Click Open Private xml (private.xml file in repository). Copy and paste contents from this repo's private.xml
 ![](https://cloud.githubusercontent.com/assets/572069/7337138/f048e632-ec58-11e4-81c0-f8795258274d.png)
-Copy and paste contents from this repo's private.xml
-
-Enable “Remap Caps Lock to Hyper"
+2. Enable “Remap Caps Lock to Hyper"
 ![](https://cloud.githubusercontent.com/assets/572069/7337135/f0298a08-ec58-11e4-80d3-eb6050f20fb7.png)
+
 ## 3 - Slate
 
 https://github.com/jigish/slate
