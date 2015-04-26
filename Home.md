@@ -32,8 +32,9 @@ https://pqrs.org/osx/karabiner/
 
 From http://brettterpstra.com/2012/12/08/a-useful-caps-lock-key/ 
 
-Launch Karabiner, select Misc & Uninstall tab and Click Open Private xml (file in repository)
+Launch Karabiner, select Misc & Uninstall tab and Click Open Private xml (private.xml file in repository)
 ![](https://cloud.githubusercontent.com/assets/572069/7337138/f048e632-ec58-11e4-81c0-f8795258274d.png)
+Copy and paste contents from this repo's private.xml
 
 Enable “Remap Caps Lock to Hyper"
 ![](https://cloud.githubusercontent.com/assets/572069/7337135/f0298a08-ec58-11e4-80d3-eb6050f20fb7.png)
@@ -41,7 +42,7 @@ Enable “Remap Caps Lock to Hyper"
 
 https://github.com/jigish/slate
 
-My slate config file (file in repository) just has full, half, quarters, send to second screen and hints.  I would recommend just starting with the basics and add bits yourself when you are familiar versus importing a big slate config from someone else.
+My slate config file (.slate file in repository) just has full, half, quarters, send to second screen and hints.  I would recommend just starting with the basics and add bits yourself when you are familiar versus importing a big slate config from someone else.  The location is in your home directory (~/)
 
 ## Usage
 
